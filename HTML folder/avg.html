@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+     <script type="text/javascript">
+        function avg(){
+        var n , sum , avg ;
+        n=parseInt(f1.t1.value);
+        sum=0;
+        A=[];
+        for(i=0;i<=n;i++)
+        {  
+            A[i]=parseFloat(prompt("enter number(n+1):"));
+            sum=sum + A[i];
+        }
+        avg=sum/n;
+        alert("Average of Given Numbers is:"+avg);
+    }
+
+    </script>
+</head>
+<body>
+ <div id="navbar">
+        <a id="logo" href="">Mathematics.com</a>
+        <a href="">Account</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+        <input placeholder="Search Mathematics.com">
+        <button>Search</button></div>
+
+        <div id="d1"><h1>Average Operation</h1></div>
+        <div id="d3">
+    <form name="f1" id="f1">
+        Enter total no. of values(n) :<br>
+        <input type="text" required name="t1"><br><br>
+        <input type="button" value="Enter values and Get Average" onclick="avg()" id="b3">
+    </form>
+    </div>
+    
+</body>
+</html>

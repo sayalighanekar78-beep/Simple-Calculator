@@ -1,0 +1,98 @@
+*{ margin:0;
+    padding:0;
+}
+#navbar{
+    height: 70px;
+    background-color:black;
+    
+}
+#logo{
+    font-weight: bolder;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(228, 157, 24);
+    font-size: 25px;
+    
+}
+button{
+    background: rgb(243, 193, 101);
+}
+a{
+    margin-right: 200px;
+    padding-top: 35px;
+    text-decoration: none;
+    color: aliceblue;
+}
+#box1{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(221, 153, 27);
+  margin: 50px;
+  padding: 50px;
+  position: relative;
+  top: 50%;
+  left: 25%;
+  border-radius: 5%;
+  text-align: center;
+ }
+ #f1{
+    text-align: center;
+ }
+ #d1{
+    height: 25px;
+    width: 500px;
+    background-color:rgb(221, 153, 27);
+     margin: 50px;
+  padding: 50px;
+  border-radius: 5%;
+  text-align: center;
+  color:whitesmoke;
+  position: relative;
+  top: 50%;
+  left: 25%;
+ }
+ #d2{
+    height: 80px;
+    width:250px;
+    border-radius: 5%;
+  color: rgb(221, 153, 27);
+  background-color:whitesmoke;
+   margin: 25px;
+  padding: 25px;
+  display: inline-block;
+text-align: center;
+position: relative;
+  top: 50%;
+  left: 25%;
+
+ }
+ #d3{
+    color: rgb(221, 153, 27);
+  background-color:whitesmoke;
+  text-align: center;
+position: relative;
+  top: 50%;
+  left: 25%;
+  height: 300px;
+    width: 300px;
+    margin: 50px;
+  padding: 50px;
+ }
+ H2{
+  font-weight: bold;
+  color: wheat;
+}
+#b1{
+  color: green;
+  text-align: center;
+  background-color: aliceblue;
+   font-weight: bold;
+}
+#b2{color: coral; 
+  font-weight:bold;
+   text-align: center;
+   color: white;
+   position: relative;top: 50%; left: 25%;}
+   #b3{
+    color: aliceblue;
+    background-color: darkgoldenrod;
+   }
